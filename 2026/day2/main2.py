@@ -1,6 +1,5 @@
-from collections import Counter
 from itertools import permutations
-
+from collections import Counter
 data =  open("input/input.in").read()
 waypoint  = "roygbv"
 
@@ -28,6 +27,8 @@ for m in item:
                 distance += steps
                 steps =0
                 break
+    if max_distance < distance:
+        max_distance = distance
 
 
 
