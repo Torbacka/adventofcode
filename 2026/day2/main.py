@@ -1,9 +1,23 @@
-
-from collections import Counter
-data =  [int(i.strip()) for i in open("input/input.in").readlines()]
-cnt = Counter(data)
+data =  open("input/input.in").read()
+waypoint  = "roygbv"
 
 
 
-print(f"part1: {cnt.most_common()[0][0]*cnt.most_common()[1][0]*cnt.most_common()[2][0]}")
-print(f"part2: {cnt.most_common()[-1][0]*cnt.most_common()[-2][0]*cnt.most_common()[-3][0]}")
+
+steps=0
+pos = 0 # 2
+distance = 0
+for i in data:
+    for x in range(6):
+        pos += 1
+        steps += 1
+        pos %=6
+
+        if i == waypoint[pos]:
+            distance += steps
+            steps =0
+            break
+
+
+
+print(distance)
