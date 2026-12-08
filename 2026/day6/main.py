@@ -77,8 +77,6 @@ for i in range(10):
         g = init_g()
         g[0][0] = s
 
-        # ['1290', '1177', '750']
-        # ['1290', '1177', '1171']
         while len(nodes) != 0:
             neighbors = set()
             for x, y, node in nodes:
